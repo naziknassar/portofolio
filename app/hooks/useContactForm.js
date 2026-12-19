@@ -4,6 +4,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { contactFields, contactFormUrl } from "../data/constants";
 import { t } from "../i18n";
 import { contactSchema } from "../lib/contactSchema";
+import { CONTACT_PREFILL_EVENT } from "../lib/contactPrefill";
 
 const STATUS_VISIBLE_MS = 7000;
 const emptyForm = Object.fromEntries(contactFields.map(({ name }) => [name, ""]));
@@ -15,8 +16,18 @@ export function useContactForm() {
     register,
     handleSubmit,
     reset,
+    setValue,
     formState: { errors, isSubmitting },
   } = useForm({ resolver: zodResolver(contactSchema), defaultValues: emptyForm, mode: "onTouched" });
+
+  useEffect(() => {
+    const prefill = ({ detail }) => {
+      setValue("subject", detail.subject, { shouldDirty: true });
+      setValue("message", detail.message, { shouldDirty: true });
+    };
+    window.addEventListener(CONTACT_PREFILL_EVENT, prefill);
+    return () => window.removeEventListener(CONTACT_PREFILL_EVENT, prefill);
+  }, [setValue]);
 
   useEffect(() => {
     if (!status) return;

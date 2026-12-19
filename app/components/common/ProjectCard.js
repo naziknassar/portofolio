@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { personalInfo } from "../../data/constants";
 import { t } from "../../i18n";
+import RequestCodeButton from "./RequestCodeButton";
 
 // The short texts a project card tells, in order. A card may leave "decision" out.
 const STORY_FIELDS = ["problem", "built", "decision", "result"];
@@ -10,13 +10,6 @@ const BUTTON =
   "inline-flex items-center rounded-full px-4 py-2 text-sm font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-500";
 const PRIMARY_BUTTON = `${BUTTON} bg-teal-700 text-white hover:bg-teal-800`;
 const OUTLINE_BUTTON = `${BUTTON} border border-gray-300 text-gray-800 hover:bg-gray-100 dark:border-gray-500 dark:text-gray-100 dark:hover:bg-gray-700`;
-
-// Private repos get a pre-filled email so a recruiter or client can ask for read access in one click.
-function requestAccessLink(title) {
-  const subject = encodeURIComponent(t("portfolio.requestSubject", { title }));
-  const body = encodeURIComponent(t("portfolio.requestBody", { title }));
-  return `mailto:${personalInfo.email}?subject=${subject}&body=${body}`;
-}
 
 export default function ProjectCard({ href, codeHref, image, title, tags, ...story }) {
   const picture = <Image className="h-full w-full object-cover object-top" src={image} alt={title} />;
@@ -86,13 +79,13 @@ export default function ProjectCard({ href, codeHref, image, title, tags, ...sto
           </Link>
         )}
         {!codeHref && (
-          <a
-            href={requestAccessLink(title)}
-            aria-label={t("portfolio.requestCodeFor", { title })}
+          <RequestCodeButton
+            subject={t("portfolio.requestSubject", { title })}
+            message={t("portfolio.requestBody", { title })}
+            label={t("portfolio.requestCode")}
+            ariaLabel={t("portfolio.requestCodeFor", { title })}
             className={OUTLINE_BUTTON}
-          >
-            {t("portfolio.requestCode")}
-          </a>
+          />
         )}
       </div>
     </article>

@@ -97,7 +97,7 @@ const en = {
     requestCodeFor: "Request access to the source code of {title}",
     requestSubject: "Code access request: {title}",
     requestBody:
-      "Hi Nazik,\n\nI would like read access to the source code of {title}.\n\nMy name:\nMy company or role:\nMy GitHub username:\n\nThank you.",
+      "I would like read access to the source code of {title}.\n\nMy company or role:\nMy GitHub username:",
   },
 
   services: {
