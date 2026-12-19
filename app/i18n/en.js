@@ -47,7 +47,7 @@ const en = {
     stack: "Freelance websites, online shops and web apps",
     subtitle: "I build fast, reliable websites and web apps for businesses in Dubai and beyond.",
     description:
-      "{years}+ years across travel, fintech and e-commerce, currently on a luxury travel platform used by real customers. I handle the full picture, from the screen to the API and the payments.",
+      "{years}+ years across travel, fintech and e-commerce, currently on a luxury travel platform. I handle the full picture, from the screen to the API and the payments.",
     hireMe: "Hire me",
     viewProjects: "View Projects",
     downloadCv: "Download CV",
@@ -77,21 +77,27 @@ const en = {
       description:
         "Published internal design-system packages (design tokens and icons) used across web and React Native at Westay.",
     },
-    fullStack: {
-      metric: "Full-stack",
-      description:
-        "Built and deployed BarakahFi end to end: NestJS API, PostgreSQL, Docker and CI, live on Render and Cloudflare.",
-    },
   },
 
   portfolio: {
     title: "Selected work",
-    subtitle: "Each project shows the problem it solves, what I built and the result.",
+    subtitle: "Each project shows the problem it solves, what I built, the key decision and the outcome.",
     labels: {
       problem: "The problem",
       built: "What I built",
-      result: "Result",
+      decision: "Key decision",
+      result: "Outcome",
     },
+    technologies: "Technologies used",
+    liveDemo: "Live demo",
+    liveDemoFor: "Live demo of {title}",
+    code: "Code",
+    codeFor: "Source code of {title}",
+    requestCode: "Request code",
+    requestCodeFor: "Request access to the source code of {title}",
+    requestSubject: "Code access request: {title}",
+    requestBody:
+      "Hi Nazik,\n\nI would like read access to the source code of {title}.\n\nMy name:\nMy company or role:\nMy GitHub username:\n\nThank you.",
   },
 
   services: {

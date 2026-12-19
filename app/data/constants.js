@@ -5,6 +5,7 @@ import booking from "../../public/booking.jpg";
 import meetingRoom from "../../public/meeting-room.jpg";
 import flightBooking from "../../public/flight-booking.jpg";
 import barakahfi from "../../public/barakahfi.jpg";
+import salon from "../../public/salon.jpg";
 
 export const siteUrl = "https://nazikdigital.com";
 export const cvFileName = "Nazik_Nassar_CV.pdf";
@@ -141,34 +142,38 @@ export const experienceData = [
 // Project data. problem / built / result are shown on each card, so they must stay factual.
 export const projectsData = [
   {
-    id: "barakahfi",
-    image: barakahfi,
-    href: "https://barakahfi.nazikdigital.com/",
-    title: "BarakahFi",
-    problem: "Muslim investors had no single place to check a stock for Sharia compliance, work out zakat and manage a budget.",
-    built: "A full product built solo: Sharia stock screening, a zakat calculator, budgets and live market prices. NestJS API, PostgreSQL, Docker and CI.",
-    result: "Live in production on Render and Cloudflare, with an automated CI pipeline.",
-    tags: ["#NextJS", "#NestJS", "#TypeScript", "#PostgreSQL"]
-  },
-  {
     id: "cake-ordering",
     image: cakeshop,
     href: "https://cakieez.nazikdigital.com/",
+    codeHref: "https://github.com/naziknassar/ecommerce",
     title: "Cakieez Cake Shop",
     problem: "A small cake shop needed online orders and card payments, without trusting the browser with prices.",
-    built: "Browse, filter and sort, cart, customer accounts, an admin area and Stripe Checkout in test mode. Prices come from the database and payments are confirmed by a signed webhook.",
+    built: "Browse, cart, customer accounts, an admin area and Stripe Checkout in test mode.",
+    decision: "Prices come from the database, and a signed webhook confirms each payment.",
     result: "The product list loads 2.6 KB instead of 48.9 MB, and each photo shrinks from 1.49 MB to 24 KB.",
-    tags: ["#React", "#Node.js", "#MongoDB", "#Stripe", "#Full-Stack"]
+    tags: ["React", "Node.js", "MongoDB", "Stripe", "Full-Stack"]
   },
   {
-    id: "flight-booking",
-    image: flightBooking,
-    href: "https://flight-booking-app.nazikdigital.workers.dev",
-    title: "SkyBook Flight Booking Platform",
-    problem: "Travellers want to search flights, choose seats and get a ticket in one smooth flow.",
-    built: "Search, seat selection, multi-passenger bookings and a PDF e-ticket on real airline data from the Duffel API sandbox. React, TypeScript, Node.js and Express.",
-    result: "Runs on the same booking API that powers live bookings for carriers like Emirates, Etihad and flydubai.",
-    tags: ["#React", "#TypeScript", "#Node.js", "#Duffel API", "#Full-Stack"]
+    id: "salon-booking",
+    image: salon,
+    href: "https://salonlounge.nazikdigital.com/",
+    title: "The Salon Lounge",
+    problem: "A barber and beauty salon wanted customers to see prices, pick a time and pay online, without phone calls.",
+    built: "A custom calendar, Stripe Checkout in test mode, email confirmation and a staff page. Next.js and Firebase, with light, dark and system themes.",
+    decision: "Each time slot is claimed in a database transaction, so two people cannot book the same one.",
+    result: "Live on Render behind Cloudflare. A booking is saved once, even when the webhook and the success page both confirm it.",
+    tags: ["NextJS", "TypeScript", "Firebase", "Stripe", "Full-Stack"]
+  },
+  {
+    id: "barakahfi",
+    image: barakahfi,
+    href: "https://barakahfi.nazikdigital.com/",
+    codeHref: "https://github.com/naziknassar/barakahfi",
+    title: "BarakahFi",
+    problem: "Muslim investors had no single place to check a stock for Sharia compliance, work out zakat and manage a budget.",
+    built: "Solo build: Sharia stock screening, a zakat calculator, budgets and live prices. NestJS API, PostgreSQL, Docker.",
+    result: "Live in production on Render and Cloudflare, with an automated CI pipeline.",
+    tags: ["NextJS", "NestJS", "TypeScript", "PostgreSQL"]
   },
   {
     id: "hotel-booking",
@@ -178,17 +183,28 @@ export const projectsData = [
     problem: "Guests need to see which rooms are free for their dates and manage bookings without calling the hotel.",
     built: "Live room availability and prices that change with the dates, secure sign-in and a page to manage bookings. React and Firebase.",
     result: "A complete flow from search to a managed reservation, live on Netlify.",
-    tags: ["#React", "#JavaScript", "#Firebase", "#Booking"]
+    tags: ["React", "JavaScript", "Firebase", "Booking"]
+  },
+  {
+    id: "flight-booking",
+    image: flightBooking,
+    href: "https://flight-booking-app.nazikdigital.workers.dev",
+    codeHref: "https://github.com/naziknassar/flight-booking-app",
+    title: "SkyBook Flight Booking Platform",
+    problem: "Travellers want to search flights, choose seats and get a ticket in one smooth flow.",
+    built: "Search, seat selection, multi-passenger bookings and a PDF e-ticket, on real airline data from the Duffel API sandbox.",
+    result: "Runs on the same booking API that powers live bookings for carriers like Emirates, Etihad and flydubai.",
+    tags: ["React", "TypeScript", "Node.js", "Duffel API", "Full-Stack"]
   },
   {
     id: "news-aggregator",
     image: meetingRoom,
-    href: "https://github.com/naziknassar/news-aggregator",
+    codeHref: "https://github.com/naziknassar/news-aggregator",
     title: "News Aggregator",
     problem: "Readers have to visit several news sites to follow one story.",
     built: "One clean feed that pulls articles from several news sources. Next.js, TypeScript and REST APIs.",
     result: "Open source on GitHub, so the code can be reviewed.",
-    tags: ["#TypeScript", "#NextJS", "#React", "#REST API"]
+    tags: ["TypeScript", "NextJS", "React", "REST API"]
   }
 ];
 
@@ -217,7 +233,7 @@ export const personalInfo = {
 };
 
 // Ids of the CV highlights, in display order. Texts live in i18n under highlights.<id>.
-export const highlightIds = ["years", "loadTime", "isr", "languages", "designSystem", "fullStack"];
+export const highlightIds = ["years", "loadTime", "isr", "languages", "designSystem"];
 
 // Texts live in i18n under skills.<id>. The first three show in the top row.
 export const skillGroups = [
