@@ -2,7 +2,7 @@ import design from "../../public/frontend-development.png";
 import code from "../../public/backend.png";
 import cakeshop from "../../public/cakeshop.jpg";
 import booking from "../../public/booking.jpg";
-import meetingRoom from "../../public/meeting-room.jpg";
+import newsAggregator from "../../public/news-aggregator.jpg";
 import flightBooking from "../../public/flight-booking.jpg";
 import barakahfi from "../../public/barakahfi.jpg";
 import salon from "../../public/salon.jpg";
@@ -176,12 +176,13 @@ export const projectsData = [
   {
     id: "hotel-booking",
     image: booking,
-    href: "https://bookingsuite.netlify.app/",
+    href: "https://bookingsuite.nazikdigital.com/en",
     title: "Hotel Booking App",
     problem: "Guests need to see which rooms are free for their dates and manage bookings without calling the hotel.",
-    built: "Live room availability and prices that change with the dates, secure sign-in and a page to manage bookings. React and Firebase.",
-    result: "A complete flow from search to a managed reservation, live on Netlify.",
-    tags: ["React", "JavaScript", "Firebase", "Booking"]
+    built: "Live room availability and prices that change with the dates, card payment with Stripe in test mode, secure sign-in and a page to manage bookings. Next.js, an Express API and Firebase, with light, dark and system themes.",
+    decision: "The server works out every price, and sign-in tokens sit in httpOnly cookies that page scripts cannot read.",
+    result: "Live on Cloudflare and Render, from search to a managed reservation.",
+    tags: ["NextJS", "TypeScript", "Node.js", "Firebase", "Stripe", "Full-Stack"]
   },
   {
     id: "flight-booking",
@@ -195,7 +196,7 @@ export const projectsData = [
   },
   {
     id: "news-aggregator",
-    image: meetingRoom,
+    image: newsAggregator,
     codeHref: "https://github.com/naziknassar/news-aggregator",
     title: "News Aggregator",
     problem: "Readers have to visit several news sites to follow one story.",
