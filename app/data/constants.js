@@ -139,17 +139,14 @@ export const experienceData = [
   }
 ];
 
-// Project data. problem / built / result are shown on each card, so they must stay factual.
+// Project data. The description is shown on each card, so it must stay factual.
 export const projectsData = [
   {
     id: "cake-ordering",
     image: cakeshop,
     href: "https://cakieez.nazikdigital.com/",
     title: "Cakieez Cake Shop",
-    problem: "A small cake shop needed online orders and card payments, without trusting the browser with prices.",
-    built: "Browse, cart, customer accounts, an admin area and Stripe Checkout in test mode.",
-    decision: "Prices come from the database, and a signed webhook confirms each payment.",
-    result: "The product list loads 2.6 KB instead of 48.9 MB, and each photo shrinks from 1.49 MB to 24 KB.",
+    description: "An online cake shop with a cart, customer accounts, an admin area and Stripe card payments in test mode.",
     tags: ["React", "Node.js", "MongoDB", "Stripe", "Full-Stack"]
   },
   {
@@ -157,10 +154,7 @@ export const projectsData = [
     image: salon,
     href: "https://salonlounge.nazikdigital.com/",
     title: "The Salon Lounge",
-    problem: "A barber and beauty salon wanted customers to see prices, pick a time and pay online, without phone calls.",
-    built: "A custom calendar, Stripe Checkout in test mode, email confirmation and a staff page. Next.js and Firebase, with light, dark and system themes.",
-    decision: "Each time slot is claimed in a database transaction, so two people cannot book the same one.",
-    result: "Live on Render behind Cloudflare. A booking is saved once, even when the webhook and the success page both confirm it.",
+    description: "Online booking for a salon: pick a service and time, pay with Stripe in test mode, and get an email confirmation.",
     tags: ["NextJS", "TypeScript", "Firebase", "Stripe", "Full-Stack"]
   },
   {
@@ -168,9 +162,7 @@ export const projectsData = [
     image: barakahfi,
     href: "https://barakahfi.nazikdigital.com/",
     title: "BarakahFi",
-    problem: "Muslim investors had no single place to check a stock for Sharia compliance, work out zakat and manage a budget.",
-    built: "Solo build: Sharia stock screening, a zakat calculator, budgets and live prices. NestJS API, PostgreSQL, Docker.",
-    result: "Live in production on Render and Cloudflare, with an automated CI pipeline.",
+    description: "A solo-built tool for Muslim investors to check stocks for Sharia compliance, work out zakat and plan a budget.",
     tags: ["NextJS", "NestJS", "TypeScript", "PostgreSQL"]
   },
   {
@@ -178,10 +170,7 @@ export const projectsData = [
     image: booking,
     href: "https://bookingsuite.nazikdigital.com/en",
     title: "Hotel Booking App",
-    problem: "Guests need to see which rooms are free for their dates and manage bookings without calling the hotel.",
-    built: "Live room availability and prices that change with the dates, card payment with Stripe in test mode, secure sign-in and a page to manage bookings. Next.js, an Express API and Firebase, with light, dark and system themes.",
-    decision: "The server works out every price, and sign-in tokens sit in httpOnly cookies that page scripts cannot read.",
-    result: "Live on Cloudflare and Render, from search to a managed reservation.",
+    description: "Search hotels, see live room availability and prices for your dates, pay with Stripe in test mode and manage bookings.",
     tags: ["NextJS", "TypeScript", "Node.js", "Firebase", "Stripe", "Full-Stack"]
   },
   {
@@ -189,9 +178,7 @@ export const projectsData = [
     image: flightBooking,
     href: "https://flight-booking-app.nazikdigital.workers.dev",
     title: "SkyBook Flight Booking Platform",
-    problem: "Travellers want to search flights, choose seats and get a ticket in one smooth flow.",
-    built: "Search, seat selection, multi-passenger bookings and a PDF e-ticket, on real airline data from the Duffel API sandbox.",
-    result: "Runs on the same booking API that powers live bookings for carriers like Emirates, Etihad and flydubai.",
+    description: "Search flights, choose seats and book for several passengers, with a PDF e-ticket, on real airline data from the Duffel sandbox.",
     tags: ["React", "TypeScript", "Node.js", "Duffel API", "Full-Stack"]
   },
   {
@@ -199,9 +186,7 @@ export const projectsData = [
     image: newsAggregator,
     codeHref: "https://github.com/naziknassar/news-aggregator",
     title: "News Aggregator",
-    problem: "Readers have to visit several news sites to follow one story.",
-    built: "One clean feed that pulls articles from several news sources. Next.js, TypeScript and REST APIs.",
-    result: "Open source on GitHub, so the code can be reviewed.",
+    description: "One clean feed that pulls articles from several news sources. Open source on GitHub.",
     tags: ["TypeScript", "NextJS", "React", "REST API"]
   }
 ];

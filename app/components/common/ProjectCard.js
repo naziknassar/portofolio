@@ -3,15 +3,12 @@ import Link from "next/link";
 import { t } from "../../i18n";
 import RequestCodeButton from "./RequestCodeButton";
 
-// The short texts a project card tells, in order. A card may leave "decision" out.
-const STORY_FIELDS = ["problem", "built", "decision", "result"];
-
 const BUTTON =
   "inline-flex items-center rounded-full px-4 py-2 text-sm font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-500";
 const PRIMARY_BUTTON = `${BUTTON} bg-teal-700 text-white hover:bg-teal-800`;
 const OUTLINE_BUTTON = `${BUTTON} border border-gray-300 text-gray-800 hover:bg-gray-100 dark:border-gray-500 dark:text-gray-100 dark:hover:bg-gray-700`;
 
-export default function ProjectCard({ href, codeHref, image, title, tags, ...story }) {
+export default function ProjectCard({ href, codeHref, image, title, tags, description }) {
   const picture = <Image className="h-full w-full object-cover object-top" src={image} alt={title} />;
 
   return (
@@ -33,17 +30,8 @@ export default function ProjectCard({ href, codeHref, image, title, tags, ...sto
         )}
       </div>
       <div className="flex-1 px-6 py-5">
-        <h3 className="mb-4 text-xl font-bold dark:text-white">{title}</h3>
-        <dl className="space-y-3">
-          {STORY_FIELDS.filter((field) => story[field]).map((field) => (
-            <div key={field}>
-              <dt className="text-xs font-semibold uppercase tracking-wide text-teal-700 dark:text-teal-400">
-                {t(`portfolio.labels.${field}`)}
-              </dt>
-              <dd className="text-base text-gray-700 dark:text-gray-300">{story[field]}</dd>
-            </div>
-          ))}
-        </dl>
+        <h3 className="mb-2 text-xl font-bold dark:text-white">{title}</h3>
+        <p className="text-base text-gray-600 dark:text-gray-300">{description}</p>
       </div>
       <ul className="flex flex-wrap gap-2 px-6 pb-5" aria-label={t("portfolio.technologies")}>
         {tags.map((tag) => (

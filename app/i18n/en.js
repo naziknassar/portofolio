@@ -81,13 +81,7 @@ const en = {
 
   portfolio: {
     title: "Selected work",
-    subtitle: "Each project shows the problem it solves, what I built, the key decision and the outcome.",
-    labels: {
-      problem: "The problem",
-      built: "What I built",
-      decision: "Key decision",
-      result: "Outcome",
-    },
+    subtitle: "A few things I have built and shipped.",
     technologies: "Technologies used",
     liveDemo: "Live demo",
     liveDemoFor: "Live demo of {title}",
