@@ -139,7 +139,7 @@ const en = {
     subtitle: "Comprehensive expertise across the full stack development lifecycle",
     frontend: {
       title: "Frontend Development",
-      description: "Modern user interfaces with React ecosystem and responsive design",
+      description: "Modern, responsive user interfaces with React and Vue",
       subtitle: "Technologies I use",
     },
     backend: {

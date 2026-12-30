@@ -6,6 +6,7 @@ import newsAggregator from "../../public/news-aggregator.jpg";
 import flightBooking from "../../public/flight-booking.jpg";
 import barakahfi from "../../public/barakahfi.jpg";
 import salon from "../../public/salon.jpg";
+import enrolmentDesk from "../../public/enrolment-desk.jpg";
 
 export const siteUrl = "https://nazikdigital.com";
 export const cvFileName = "Nazik_Nassar_CV.pdf";
@@ -21,6 +22,8 @@ const frontEndSkills = [
   "JavaScript", 
   "TypeScript",
   "NextJS",
+  "Vue 3 / Nuxt",
+  "Pinia",
   "Redux",
   "GraphQL",
   "RTK Query",
@@ -32,7 +35,7 @@ const frontEndSkills = [
   "i18n (English / Arabic RTL)",
   "Sitecore XM Cloud (Headless CMS)",
   "Performance Optimization",
-  "Testing (Jest, React Testing Library, Vitest)"
+  "Testing (Jest, React Testing Library, Vitest, Playwright)"
 ];
 
 const backEndSkills = [
@@ -150,22 +153,6 @@ export const projectsData = [
     tags: ["React", "Node.js", "MongoDB", "Stripe", "Full-Stack"]
   },
   {
-    id: "salon-booking",
-    image: salon,
-    href: "https://salonlounge.nazikdigital.com/",
-    title: "The Salon Lounge",
-    description: "Online booking for a salon: pick a service and time, pay with Stripe in test mode, and get an email confirmation.",
-    tags: ["NextJS", "TypeScript", "Firebase", "Stripe", "Full-Stack"]
-  },
-  {
-    id: "barakahfi",
-    image: barakahfi,
-    href: "https://barakahfi.nazikdigital.com/",
-    title: "BarakahFi",
-    description: "A solo-built tool for Muslim investors to check stocks for Sharia compliance, work out zakat and plan a budget.",
-    tags: ["NextJS", "NestJS", "TypeScript", "PostgreSQL"]
-  },
-  {
     id: "hotel-booking",
     image: booking,
     href: "https://bookingsuite.nazikdigital.com/en",
@@ -174,12 +161,37 @@ export const projectsData = [
     tags: ["NextJS", "TypeScript", "Node.js", "Firebase", "Stripe", "Full-Stack"]
   },
   {
+    id: "enrolment-desk",
+    image: enrolmentDesk,
+    href: "https://enrolment.nazikdigital.com/",
+    codeHref: "https://github.com/naziknassar/enrolment-desk",
+    title: "Enrolment Desk",
+    description: "Student admissions and fees for an institute: online applications, instalments, receipts and overdue reminders. First built for a local client; the demo uses made-up data.",
+    tags: ["Vue", "Nuxt", "TypeScript", "Node.js", "PostgreSQL", "Full-Stack"]
+  },
+  {
+    id: "salon-booking",
+    image: salon,
+    href: "https://salonlounge.nazikdigital.com/",
+    title: "The Salon Lounge",
+    description: "Online booking for a salon: pick a service and time, pay with Stripe in test mode, and get an email confirmation.",
+    tags: ["NextJS", "TypeScript", "Firebase", "Stripe", "Full-Stack"]
+  },
+  {
     id: "flight-booking",
     image: flightBooking,
     href: "https://flight-booking-app.nazikdigital.workers.dev",
     title: "SkyBook Flight Booking Platform",
     description: "Search flights, choose seats and book for several passengers, with a PDF e-ticket, on real airline data from the Duffel sandbox.",
     tags: ["React", "TypeScript", "Node.js", "Duffel API", "Full-Stack"]
+  },
+  {
+    id: "barakahfi",
+    image: barakahfi,
+    href: "https://barakahfi.nazikdigital.com/",
+    title: "BarakahFi",
+    description: "A solo-built tool for Muslim investors to check stocks for Sharia compliance, work out zakat and plan a budget.",
+    tags: ["NextJS", "NestJS", "TypeScript", "PostgreSQL"]
   },
   {
     id: "news-aggregator",
@@ -242,7 +254,7 @@ export const profile = {
   certification: "Sitecore XM Cloud Developer Certification",
   address: { city: "Dubai", country: "AE" },
   knowsAbout: [
-    "React", "Next.js", "TypeScript", "JavaScript", "Node.js", "Sitecore XM Cloud",
+    "React", "Next.js", "Vue.js", "Nuxt", "TypeScript", "JavaScript", "Node.js", "Sitecore XM Cloud",
     "NestJS", "PostgreSQL", "React Native", "Docker",
     "MongoDB", "Firebase", "Full-Stack Web Development", "Performance Optimization",
     "Enterprise Applications",

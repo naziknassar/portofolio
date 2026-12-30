@@ -15,16 +15,18 @@ export default function Home() {
   const { darkMode, toggleTheme } = useTheme();
 
   return (
-    <main className="bg-white px-5 md:px-20 lg:px-40 dark:bg-gray-900">
-      <Header darkMode={darkMode} onToggleDarkMode={toggleTheme} />
-      <Hero />
-      <Projects />
-      <Services />
-      <Highlights />
-      <Experience />
-      <Skills />
-      <Contact />
+    <>
+      <main className="bg-white px-5 md:px-20 lg:px-40 dark:bg-gray-900">
+        <Header darkMode={darkMode} onToggleDarkMode={toggleTheme} />
+        <Hero />
+        <Projects />
+        <Services />
+        <Highlights />
+        <Experience />
+        <Skills />
+        <Contact />
+      </main>
       <Footer />
-    </main>
+    </>
   );
 }
