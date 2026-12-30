@@ -180,10 +180,10 @@ export const projectsData = [
   {
     id: "flight-booking",
     image: flightBooking,
-    href: "https://flight-booking-app.nazikdigital.workers.dev",
+    href: "https://skybook.nazikdigital.com/",
     title: "SkyBook Flight Booking Platform",
-    description: "Search flights, choose seats and book for several passengers, with a PDF e-ticket, on real airline data from the Duffel sandbox.",
-    tags: ["React", "TypeScript", "Node.js", "Duffel API", "Full-Stack"]
+    description: "Search flights, pick seats, pay with Stripe in test mode, then manage, check in or cancel the booking.",
+    tags: ["NextJS", "NestJS", "TypeScript", "PostgreSQL", "Stripe"]
   },
   {
     id: "barakahfi",
