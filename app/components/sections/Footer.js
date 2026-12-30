@@ -1,5 +1,6 @@
 import { navSections, personalInfo } from "../../data/constants";
 import { t } from "../../i18n";
+import Logo from "../common/Logo";
 import SocialLinks from "../common/SocialLinks";
 
 export default function Footer() {
@@ -29,6 +30,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="border-t border-gray-700 mt-8 pt-8 text-center">
+          <Logo className="mx-auto mb-4 h-7 w-auto" accentClassName="text-teal-300" />
           <p className="text-gray-400">
             {t("footer.copyright", { year: new Date().getFullYear(), name: personalInfo.name })}
           </p>
